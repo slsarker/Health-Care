@@ -1,0 +1,30 @@
+5S
+jishan
++521521212
+Male
+25
+basundhara
+Dr. sagor
+ICU-401
+matha
+
+12D
+RATUL
++8801253653
+Male
+22
+BASHUNDHARA
+Dr. sagor
+HDU-504
+FEVER
+
+1
+sa
+121212
+Male
+22
+faf
+Dr. sagor
+G-304
+dfs
+
